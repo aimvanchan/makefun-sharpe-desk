@@ -1,3 +1,8 @@
+﻿# sharpe-climb desk entry (aimvanchan)
+
+[![make.fun · desk-sharpe-climb-20261210](https://make.fun/badge/desk-sharpe-climb-20261210.svg)](https://make.fun/bounty/desk-sharpe-climb-20261210?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261210)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261210/aimvanchan/makefun-sharpe-desk/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261210/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261210)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261210/aimvanchan/makefun-sharpe-desk/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261210?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261210)
 # The Sharpe-ratio climb desk: a round's entry
 
 This is the whole entry for a round of the sharpe-climb campaign on make.fun: one file, `DESK.json`, naming the
@@ -83,3 +88,4 @@ Linking a GitHub account to your make.fun account is optional: a credited change
 under the contributor's GitHub identity once one is linked, and without it your credit still counts and its change
 waits until you link one. A pull request is read only from a GitHub account linked to your make.fun account, and a
 linked account that hides the link on its profile takes no work here.
+
